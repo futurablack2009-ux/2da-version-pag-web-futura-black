@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>futura black - Portfolio</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Righteous&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/style.css">
+    
+    </head>
+<body>
+
+    <div id="home-page">
+        <section class="hero">
+            <div class="dot-cluster" style="position: absolute; top: 40px; left: 30px; color: var(--text-dark); opacity: 0.3;">
+                <span></span><span></span><span></span> <span></span><span></span><span></span> <span></span><span></span><span></span>
+            </div>
+            <div class="abstract-icon" style="position: absolute; top: 50px; right: 40px;">
+                <svg width="35" height="35" viewbox="0 0 35 35" fill="none">
+                    <rect x="5" y="5" width="8" height="25" fill="var(--accent-primary)" opacity="0.4" /> 
+                    <rect x="15" y="10" width="8" height="20" fill="var(--accent-primary)" opacity="0.5" /> 
+                    <rect x="25" y="2" width="8" height="28" fill="var(--accent-primary)" opacity="0.6" />
+                </svg>
+            </div>
+            <h1 class="logo retro-title" id="logo-text">futura black</h1>
+            
+            <div class="carousel-container">
+                <div class="carousel" id="project-carousel">
+                    <div class="carousel-item">PROJECT 01: DIGITAL BRANDING</div>
+                    <div class="carousel-item">PROJECT 02: CAMPAIGN DESIGN</div>
+                    <div class="carousel-item">PROJECT 03: GAME ENVIRONMENTS</div>
+                    <div class="carousel-item">PROJECT 04: INTERACTIVE APPS</div>
+                </div>
+                <div class="carousel-nav" id="carousel-nav">
+                </div>
+            </div>
+
+            <div class="btn-container">
+                <a href="#showcase" class="retro-btn">View Projects</a>
+                <a href="#contact" class="retro-btn retro-btn-secondary">Get in Touch</a>
+            </div>
+        </section>
+
+        <section class="wave-section-orange">
+             <div class="section">
+                <h2 class="section-title retro-title">Vision</h2>
+                <div class="vision-text" id="vision-text">Creating bold, playful visual systems that bridge retro gaming aesthetics with modern digital branding. Every pixel tells a story, every color choice sparks nostalgia, and every design invites interaction.</div>
+                <div class="btn-container">
+                    <a href="#services" class="retro-btn retro-btn-secondary">Explore Services</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="services">
+            <h2 class="section-title retro-title">Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-image">🎨</div>
+                    <div class="service-content">
+                        <h3 class="service-title retro-title">Digital Branding</h3>
+                        <p class="service-desc">Complete visual identity systems for digital platforms, combining retro-futuristic aesthetics with contemporary brand strategy.</p>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-image">📢</div>
+                    <div class="service-content">
+                        <h3 class="service-title retro-title">Campaign Design</h3>
+                        <p class="service-desc">Eye-catching sales campaigns and social media content that captures attention and drives engagement through playful design.</p>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-image">🎮</div>
+                    <div class="service-content">
+                        <h3 class="service-title retro-title">Game Environments</h3>
+                        <p class="service-desc">Ludic and interactive visual experiences inspired by classic gaming culture and Japanese pop aesthetics.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="btn-container">
+                <a href="#contact" class="retro-btn">Start a Project</a>
+            </div>
+        </section>
+
+        <section class="wave-section-maroon" id="showcase">
+            <h2 class="section-title retro-title">Featured Work</h2>
+            <div class="showcase-grid">
+                <div class="work-card" onclick="showProject('project-retro-gaming')"><div class="work-image">🎮</div><div class="work-info"><h3 class="work-title retro-title">Retro Gaming Brand</h3><p class="work-category">Digital Branding</p></div></div>
+                <div class="work-card" onclick="showProject('project-pop-culture')"><div class="work-image">🕹️</div><div class="work-info"><h3 class="work-title retro-title">Pop Culture Campaign</h3><p class="work-category">Social Media</p></div></div>
+                <div class="work-card" onclick="showProject('project-data-viz')"><div class="work-image">👾</div><div class="work-info"><h3 class="work-title retro-title">Data Visualization</h3><p class="work-category">Infographics</p></div></div>
+                <div class="work-card" onclick="showProject('project-interactive')"><div class="work-image">🎯</div><div class="work-info"><h3 class="work-title retro-title">Interactive Experience</h3><p class="work-category">Game Design</p></div></div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2 class="section-title retro-title" id="about-title">About Me</h2>
+            <div class="about-content">
+                <p class="about-text" id="about-text">A 2D vector graphic designer specializing in visual communication systems with a passion for retro-futuristic aesthetics. Blending sci-fi influences, pop culture, and Japanese design sensibilities to create clean, fun, and memorable visual experiences. From digital branding to game-like environments, every project is an opportunity to push creative boundaries while maintaining clarity and purpose.</p>
+            </div>
+            <div class="btn-container">
+                <a href="#contact" class="retro-btn retro-btn-secondary">Let's Collaborate</a>
+            </div>
+        </section>
+
+        <section class="contact" id="contact">
+            <h2 class="contact-title retro-title">Let's Connect</h2>
+            <div class="contact-info">
+                <a href="mailto:hello@futurablack.design" class="contact-item">
+                    <div class="contact-label">Email</div>
+                    <div id="contact-email">hello@futurablack.design</div>
+                </a>
+                <a href="https://wa.me/15551234567" target="_blank" class="contact-item">
+                    <div class="contact-label">WhatsApp/Phone</div>
+                    <div id="contact-phone">+1 (555) 123-4567</div>
+                </a>
+            </div>
+            <div class="btn-container">
+                <a href="mailto:hello@futurablack.design" class="retro-btn">Send an Email</a>
+            </div>
+        </section>
+    </div>
+
+    <div id="project-pages" style="display: none;">
+        
+        <div id="project-retro-gaming" class="project-page">
+            <div class="project-header">
+                <button class="retro-btn retro-btn-secondary" onclick="showHomePage()">← Back to Home</button>
+                <h1 class="project-main-title retro-title">🎮 Retro Gaming Brand</h1>
+                <p class="project-category">Digital Branding</p>
+            </div>
+            <div class="project-hero-image"><div class="project-hero-content">🎮</div></div>
+            <div class="project-content">
+                <div class="project-section">
+                    <h2 class="project-section-title retro-title">The Challenge</h2>
+                    <p class="project-text">A new indie game studio needed a complete visual identity that would resonate with nostalgic gamers while appealing to modern audiences. The brand had to stand out in a crowded market of retro-inspired gaming companies without feeling derivative or outdated.</p>
+                </div>
+                <div class="project-section">
+                    <h2 class="project-section-title retro-title">The Solution</h2>
+                    <p class="project-text">Developed a comprehensive brand system inspired by 1980s arcade culture, featuring chunky pixel-perfect typography, a vibrant neon color palette, and geometric patterns reminiscent of early console graphics. The identity system included logo variations, color schemes, iconography, and UI elements that could scale across digital platforms.</p>
+                </div>
+                <div class="project-gallery">
+                    <div class="gallery-item">📱 Social Media Assets</div>
+                    <div class="gallery-item">🖥️ Website Design</div>
+                    <div class="gallery-item">🎨 Brand Guidelines</div>
+                    <div class="gallery-item">👕 Merchandise</div>
+                </div>
+            </div>
+            <div class="project-navigation">
+                <h3 class="nav-title retro-title">Explore More Projects</h3>
+                <div class="project-nav-grid">
+                    <button class="project-nav-card" onclick="showProject('project-pop-culture')"><div class="nav-icon">🕹️</div><div class="nav-label">Pop Culture Campaign</div></button> 
+                    <button class="project-nav-card" onclick="showProject('project-data-viz')"><div class="nav-icon">👾</div><div class="nav-label">Data Visualization</div></button> 
+                    <button class="project-nav-card" onclick="showProject('project-interactive')"><div class="nav-icon">🎯</div><div class="nav-label">Interactive Experience</div></button>
+                </div>
+            </div>
+        </div>
+
+        <div id="project-pop-culture" class="project-page">
+            <div class="project-header">
+                <button class="retro-btn retro-btn-secondary" onclick="showHomePage()">← Back to Home</button>
+                <h1 class="project-main-title retro-title">🕹️ Pop Culture Campaign</h1>
+                <p class="project-category">Social Media Campaign</p>
+            </div>
+            <div class="project-hero-image"><div class="project-hero-content">🕹️</div></div>
+            <div class="project-content">
+                <div class="project-section">
+                    <h2 class="project-section-title retro-title">The Challenge</h2>
+                    <p class="project-text">A lifestyle brand wanted to launch a limited-edition product line celebrating 90s Japanese pop culture. They needed a campaign that would generate buzz on social media, appeal to millennials and Gen Z, and drive pre-orders within a tight 3-week window.</p>
+                </div>
+                <div class="project-section">
+                    <h2 class="project-section-title retro-title">The Solution</h2>
+                    <p class="project-text">Created a vibrant, anime-inspired visual campaign featuring bold typography, dynamic compositions, and a color palette pulled from classic manga and anime aesthetics. Designed a series of animated social media posts, stories, and carousel ads that told a narrative story across platforms.</p>
+                </div>
+                <div class="project-gallery">
+                    <div class="gallery-item">📸 Instagram Stories</div>
+                    <div class="gallery-item">🎬 TikTok Content</div>
+                    <div class="gallery-item">🎪 Launch Event Graphics</div>
+                    <div class="gallery-item">🎁 User Templates</div>
+                </div>
+            </div>
+            <div class="project-navigation">
+                <h3 class="nav-title retro-title">Explore More Projects</h3>
+                <div class="project-nav-grid">
+                    <button class="project-nav-card" onclick="showProject('project-retro-gaming')"><div class="nav-icon">🎮</div><div class="nav-label">Retro Gaming Brand</div></button> 
+                    <button class="project-nav-card" onclick="showProject('project-data-viz')"><div class="nav-icon">👾</div><div class="nav-label">Data Visualization</div></button> 
+                    <button class="project-nav-card" onclick="showProject('project-interactive')"><div class="nav-icon">🎯</div><div class="nav-label">Interactive Experience</div></button>
+                </div>
+            </div>
+        </div>
+
+        <div id="project-data-viz" class="project-page">
+            <div class="project-header">
+                <button class="retro-btn retro-btn-secondary" onclick="showHomePage()">← Back to Home</button>
+                <h1 class="project-main-title retro-title">👾 Data Visualization</h1>
+                <p class="project-category">Infographics</p>
+            </div>
+            <div class="project-hero-image"><div class="project-hero-content">👾</div></div>
+            <div class="project-content">
+                <div class="project-section">
+                    <h2 class="project-section-title retro-title">The Challenge</h2>
+                    <p class="project-text">A tech research firm needed to present complex gaming industry statistics and trends in a way that would be engaging for both industry professionals and casual readers. Traditional charts and graphs weren't capturing attention in their annual report, and the data was getting lost in dense text.</p>
+                </div>
+                <div class="project-section">
+                    <h2 class="project-section-title retro-title">The Solution</h2>
+                    <p class="project-text">Transformed dry statistics into playful, game-inspired infographics using pixel art elements, arcade-style progress bars, and retro UI components. Each data point was visualized as a game mechanic—market growth became power-up meters, demographic breakdowns turned into character selection screens, and trend comparisons were presented as versus mode matchups.</p>
+                </div>
+                <div class="project-gallery">
+                    <div class="gallery-item">📊 Annual Report</div>
+                    <div class="gallery-item">📈 Trend Analysis</div>
+                    <div class="gallery-item">🎮 Interactive Charts</div>
+                    <div class="gallery-item">📱 Social Graphics</div>
+                </div>
+            </div>
+            <div class="project-navigation">
+                <h3 class="nav-title retro-title">Explore More Projects</h3>
+                <div class="project-nav-grid">
+                    <button class="project-nav-card" onclick="showProject('project-retro-gaming')"><div class="nav-icon">🎮</div><div class="nav-label">Retro Gaming Brand</div></button> 
+                    <button class="project-nav-card" onclick="showProject('project-pop-culture')"><div class="nav-icon">🕹️</div><div class="nav-label">Pop Culture Campaign</div></button> 
+                    <button class="project-nav-card" onclick="showProject('project-interactive')"><div class="nav-icon">🎯</div><div class="nav-label">Interactive Experience</div></button>
+                </div>
+            </div>
+        </div>
+
+        <div id="project-interactive" class="project-page">
+            <div class="project-header">
+                <button class="retro-btn retro-btn-secondary" onclick="showHomePage()">← Back to Home</button>
+                <h1 class="project-main-title retro-title">🎯 Interactive Experience</h1>
+                <p class="project-category">Game Design</p>
+            </div>
+            <div class="project-hero-image"><div class="project-hero-content">🎯</div></div>
+            <div class="project-content">
+                <div class="project-section">
+                    <h2 class="project-section-title retro-title">The Challenge</h2>
+                    <p class="project-text">An educational platform wanted to gamify their onboarding process to increase user retention and engagement. Traditional tutorial flows had high drop-off rates, and users weren't exploring all the platform's features. They needed something fun, memorable, and effective at teaching complex workflows.</p>
+                </div>
+                <div class="project-section">
+                    <h2 class="project-section-title retro-title">The Solution</h2>
+                    <p class="project-text">Designed a fully interactive onboarding experience styled as a retro adventure game. Users progressed through levels, each teaching a different platform feature through playful challenges and mini-games. Incorporated achievement badges, progress tracking, and unlockable content. The visual design mixed 16-bit aesthetics with modern UI principles for maximum nostalgia and usability.</p>
+                </div>
+                <div class="project-gallery">
+                    <div class="gallery-item">🎮 Level Design</div>
+                    <div class="gallery-item">🏆 Achievement System</div>
+                    <div class="gallery-item">🎨 Character Design</div>
+                    <div class="gallery-item">📱 Mobile Adaptation</div>
+                </div>
+            </div>
+            <div class="project-navigation">
+                <h3 class="nav-title retro-title">Explore More Projects</h3>
+                <div class="project-nav-grid">
+                    <button class="project-nav-card" onclick="showProject('project-retro-gaming')"><div class="nav-icon">🎮</div><div class="nav-label">Retro Gaming Brand</div></button> 
+                    <button class="project-nav-card" onclick="showProject('project-pop-culture')"><div class="nav-icon">🕹️</div><div class="nav-label">Pop Culture Campaign</div></button> 
+                    <button class="project-nav-card" onclick="showProject('project-data-viz')"><div class="nav-icon">👾</div><div class="nav-label">Data Visualization</div></button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="js/script.js"></script>
+
+</body>
+</html>
